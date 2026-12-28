@@ -96,54 +96,21 @@
   <input type="hidden" name="form-name" value="pieteikums">
   <p hidden><label>Neaizpildiet šo lauku <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <div class="form__head"><span id="form-title">Tāmes pieteikums</span><span>Bez maksas</span></div>
-  <fieldset class="form__group">
-    <legend class="form__legend"><span aria-hidden="true">01</span> Kontakti</legend>
-    <div class="form__row form__row--2">
-      <div class="field">
+  <div class="form__row form__row--2">
+<div class="field">
         <label for="lf-name">Vārds</label>
         <input id="lf-name" name="name" type="text" autocomplete="name" maxlength="100" required>
       </div>
-      <div class="field">
+<div class="field">
         <label for="lf-phone">Tālrunis</label>
         <input id="lf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" required aria-describedby="lf-phone-hint">
         <p id="lf-phone-hint" class="visually-hidden">Piemēram, +371 20000000</p>
       </div>
+</div>
+<div class="field">
+      <label for="lf-message">Par jūsu ieceri <span class="opt">(nav obligāts)</span></label>
+      <textarea id="lf-message" name="message" rows="2" maxlength="2000" placeholder="Platība, stāvi, vai ir projekts…"></textarea>
     </div>
-    <div class="field">
-      <label for="lf-email">E-pasts <span class="opt">(nav obligāts)</span></label>
-      <input id="lf-email" name="email" type="email" autocomplete="email" maxlength="120">
-    </div>
-  </fieldset>
-  <fieldset class="form__group">
-    <legend class="form__legend"><span aria-hidden="true">02</span> Par māju <span class="opt">(nav obligāts)</span></legend>
-    <fieldset class="field">
-      <legend>Vai jums ir zemes gabals?</legend>
-      <div class="choices">
-        <label class="choice"><input type="radio" name="zemes_gabals" value="Jā, ar būvatļauju"><span>Jā, ar būvatļauju</span></label>
-        <label class="choice"><input type="radio" name="zemes_gabals" value="Jā, bez būvatļaujas"><span>Jā, bez būvatļaujas</span></label>
-        <label class="choice"><input type="radio" name="zemes_gabals" value="Vēl meklēju"><span>Vēl meklēju</span></label>
-      </div>
-    </fieldset>
-    <fieldset class="field">
-      <legend>Kur ir zemes gabals?</legend>
-      <div class="choices">
-        <label class="choice"><input type="radio" name="lokacija" value="Rīga vai Pierīga"><span>Rīga vai Pierīga</span></label>
-        <label class="choice"><input type="radio" name="lokacija" value="Cits novads"><span>Cits novads</span></label>
-      </div>
-    </fieldset>
-    <fieldset class="field">
-      <legend>Kad plānojat sākt?</legend>
-      <div class="choices">
-        <label class="choice"><input type="radio" name="sakums" value="2027. gada pavasarī"><span>2027. gada pavasarī</span></label>
-        <label class="choice"><input type="radio" name="sakums" value="2027. gada rudenī"><span>2027. gada rudenī</span></label>
-        <label class="choice"><input type="radio" name="sakums" value="Vēlāk"><span>Vēlāk</span></label>
-      </div>
-    </fieldset>
-    <div class="field">
-      <label for="lf-message">Par jūsu ieceri</label>
-      <textarea id="lf-message" name="message" rows="3" maxlength="2000" placeholder="Platība, stāvi, vai ir projekts…"></textarea>
-    </div>
-  </fieldset>
   <input type="hidden" name="utm_source">
   <input type="hidden" name="utm_medium">
   <input type="hidden" name="utm_campaign">
