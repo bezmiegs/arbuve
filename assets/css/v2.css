@@ -189,3 +189,12 @@
   .v2 .politika__dala { gap: 8px; }
 }
 .v2 .field-error:empty { display: none; }
+/* telefonā: maza poga bildes apakšā, māja paliek redzama */
+@media (max-width: 599px) {
+  .v2 .vakars__foto { height: 100%; }
+  .v2 .vakars__in { display: flex; flex-direction: column; align-items: flex-start; min-height: clamp(28rem, calc(100svh - var(--header-h) - 5rem), 38rem); padding-bottom: 1.25rem; }
+  .v2 .vakars__in > .btn { margin-top: auto; align-self: flex-start; width: auto !important; height: auto !important; min-height: 2.75rem; padding: .5rem .875rem; gap: .5rem; font-size: .8125rem !important; border-radius: .5rem !important; white-space: nowrap; }
+  .v2 .vakars__bot { align-self: flex-start; min-height: 0; margin-top: .75rem; padding-bottom: 0; gap: .5rem .625rem; }
+  .v2 .vakars__bot .tel-link { font-size: .8125rem; }
+  .v2 .vakars__bot .sledzis { padding: 0 .625rem; font-size: .8125rem; }
+}
