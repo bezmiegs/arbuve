@@ -1,0 +1,60 @@
+/* ==========================================================================
+   A.R.A. BŪVE - labojumi (2026-12-28)
+   Ielādēt PĒC site.css. Izdzēšot šo failu, lapa ir tieši tāda kā iepriekš.
+   ========================================================================== */
+
+/* 3. Mazāki tukšumi starp sadaļām · 4. Lielāki sīkie burti */
+:root {
+  --section-y: clamp(3.25rem, 1.75rem + 3.6vw, 6rem);
+  --fs-mono: .875rem;
+}
+
+/* 1. Sīkdatņu izvēle: zema josla, kas neaizsedz formu */
+@media (min-width: 900px) {
+  .cookie-banner {
+    left: 0; right: 0; bottom: 0; max-width: none; margin: 0;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2.5rem; align-items: center;
+    padding: .8rem max(var(--gutter), (100% - var(--container)) / 2) calc(.8rem + env(safe-area-inset-bottom));
+    border-width: 1px 0 0; box-shadow: 0 -8px 30px rgb(0 0 0 / .25);
+  }
+  .cookie-banner > * { grid-column: 1; }
+  .cookie-banner h2 { font-size: 1rem; margin: 0 0 .1rem; }
+  .cookie-banner p { font-size: .875rem; line-height: 1.4; margin: 0; }
+  .cookie-banner a { font-size: .875rem; justify-self: start; }
+  .cookie-actions { grid-column: 2; grid-row: 1 / span 3; margin: 0; grid-template-columns: repeat(3, auto); }
+  .cookie-actions .btn { padding-inline: 1rem; white-space: nowrap; }
+}
+@media (max-width: 899px) {
+  .cookie-banner { left: .5rem; right: .5rem; bottom: calc(.5rem + env(safe-area-inset-bottom)); max-width: none; padding: 1rem; }
+  .cookie-banner p { font-size: .875rem; line-height: 1.4; }
+  .cookie-actions { grid-template-columns: 1fr 1fr; margin-top: .75rem; }
+  .cookie-actions .btn:last-child { grid-column: 1 / -1; }
+}
+
+/* 2. Sākuma ekrāns: trīs priekšrocības redzamas bez ritināšanas */
+@media (min-width: 900px) {
+  .hero h1 { font-size: clamp(2.5rem, min(1.1rem + 4.4vw, 9.6svh), 6.25rem); margin-bottom: min(1.5rem, 2.4svh); }
+  .hero .lead { margin-bottom: min(1.25rem, 2svh); }
+  .hero__inner { padding-top: clamp(1.5rem, 5svh, 7rem); }
+  .hero__proof { margin-top: clamp(1.25rem, 3.5svh, 4rem); }
+  .hero__form .form { padding: 1.75rem; gap: .9rem; }
+  .hero__form .form .btn { min-height: 3.5rem; padding-inline: 1rem; font-size: 1rem; }
+}
+
+/* 4. Teikumi parastajiem burtiem, nevis sīkiem LIELAJIEM */
+.hero__proof span, .stamp span { font-family: var(--font); font-size: .9375rem; letter-spacing: 0; text-transform: none; line-height: 1.4; }
+.hero__proof span { color: rgb(242 237 227 / .82); }
+.contact-list span, .crumbs, .form__after, .site-footer h2 { font-size: .8125rem; }
+
+/* 5. Salīdzinājums bez svītrojuma */
+.compare__them { text-decoration: none; }
+
+/* 6. WhatsApp poga mazāka un tuvāk malai */
+@media (min-width: 768px) {
+  .wa-float { right: .5rem; bottom: calc(1rem + env(safe-area-inset-bottom)); width: 2.75rem; height: 2.75rem; }
+  .wa-float svg { width: 1.375rem; height: 1.375rem; }
+}
+
+/* 7. WhatsApp poga neaizsedz kājenes saites · atstarpe pēc piedāvājuma kartītes */
+@media (min-width: 768px) { .footer-small { padding-right: 2.5rem; } }
+.lead-offer .offer-card { margin-bottom: 2rem; }

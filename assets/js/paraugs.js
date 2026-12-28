@@ -1,0 +1,1 @@
+document.addEventListener('submit',function(e){e.preventDefault();var s=e.target.querySelector('.form-status');if(s)s.textContent='Šis ir paraugs. Dati netika nosūtīti.'});
