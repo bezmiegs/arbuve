@@ -58,3 +58,10 @@
 /* 7. WhatsApp poga neaizsedz kājenes saites · atstarpe pēc piedāvājuma kartītes */
 @media (min-width: 768px) { .footer-small { padding-right: 2.5rem; } }
 .lead-offer .offer-card { margin-bottom: 2rem; }
+
+/* piekrišanas teikums kājenē, visās lapās */
+.footer-piekrisana { margin: 3rem 0 0; padding-top: 1.5rem; border-top: 1px solid var(--line-dark); max-width: none; font-size: .875rem; line-height: 1.5; color: rgb(242 237 227 / .86); }
+.footer-piekrisana a { text-decoration: underline; text-underline-offset: .2em; }
+.footer-piekrisana + .footer-small { margin-top: 1rem; padding-top: 0; border-top: 0; align-items: center; }
+.prose { max-width: 36em; }
+@media (max-width: 767px) { .site-footer { padding-bottom: 5.5rem; } }

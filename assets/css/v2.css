@@ -145,3 +145,17 @@
 }
 
 .v2 .vizual { position: absolute; left: 1rem; bottom: 1rem; padding: .35rem .7rem; background: rgb(12 11 9 / .75); color: var(--paper); font-size: .8125rem; }
+
+/* atstarpes: poga nedrīkst pielipt ievadam, telefonā foto netiek apgriezts uz pusi */
+.v2 .vakars__in > .btn { margin-top: 1.5rem; justify-self: start; align-self: start; max-width: 100%; }
+@media (max-width: 899px) {
+  .v2 .vakars__in > .btn { margin-top: 0; }
+  .v2 .vakars__bot { column-gap: .75rem; }
+}
+@media (max-width: 599px) { .v2 .solis { height: min(calc(100svh - var(--header-h)), 30rem); } }
+/* telefonā poga stāv uzreiz zem ievada, lai sīkdatņu logs to neaizsedz */
+@media (max-width: 899px) {
+  .v2 .vakars__top { min-height: 0; }
+  .v2 .vakars__in > .btn { margin-top: 1.5rem; }
+  .v2 .vakars__bot { min-height: 20rem; }
+}

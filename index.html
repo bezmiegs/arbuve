@@ -32,8 +32,8 @@
 <link rel="stylesheet" href="/arbuve/assets/css/site.css?v=20261204c">
 <script src="/arbuve/assets/js/consent.js?v=20261204c" defer></script>
 
-<link rel="stylesheet" href="/arbuve/assets/css/labojumi.css">
-<link rel="stylesheet" href="/arbuve/assets/css/v2.css">
+<link rel="stylesheet" href="/arbuve/assets/css/labojumi.css?v=4">
+<link rel="stylesheet" href="/arbuve/assets/css/v2.css?v=4">
 <script src="/arbuve/assets/js/paraugs.js" defer></script>
 <script src="/arbuve/assets/js/jauna.js" defer></script>
 </head>
@@ -306,13 +306,48 @@
 </div>
 </div>
 </div>
+<p class="footer-piekrisana">Lietojot šo vietni, jūs automātiski piekrītat tās <a href="/arbuve/privatums/">Privātuma politikai</a>. Analītikas un mārketinga sīkdatnes ieslēdzam tikai ar jūsu atsevišķu atļauju.</p>
 <div class="footer-small">
-<span>© <span>2026</span> SIA “A.R.A. BŪVE”</span>
-<span><a href="/arbuve/privatums/">Privātuma politika</a> · <a href="/arbuve/sikdatnes/">Sīkdatnes</a> · <button class="link-btn" type="button">Sīkdatņu iestatījumi</button></span>
+<span>© <span data-year>2026</span> SIA “A.R.A. BŪVE”</span>
+<span><a href="/arbuve/privatums/">Privātuma politika</a> · <a href="/arbuve/sikdatnes/">Sīkdatnes</a> · <button class="link-btn" type="button" data-consent="settings">Sīkdatņu iestatījumi</button></span>
 </div>
 </div>
 </footer>
 <a aria-label="Rakstīt WhatsApp" class="wa-float" href="https://wa.me/37125236715?text=Labdien!%20V%C4%93los%20uzzin%C4%81t%20vair%C4%81k%20par%20J%C5%ABsu%20b%C5%ABvniec%C4%ABbas%20pakalpojumiem." rel="noopener" target="_blank"><svg aria-hidden="true" height="28" viewBox="0 0 32 32" width="28"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9 0-5.9 4.8-10.6 10.8-10.6s10.8 4.8 10.8 10.6c.1 5.9-4.8 10.7-10.7 10.7zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z" fill="currentColor"></path></svg></a>
 </div>
+<section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-title" hidden>
+  <h2 id="cookie-title">Sīkdatņu izvēle</h2>
+  <p>Vietne izmanto tehniski nepieciešamās sīkdatnes, kas nodrošina tās darbību un saglabā jūsu izvēli. Analītikas un mārketinga sīkdatnes izmantojam tikai ar jūsu piekrišanu.</p>
+  <a href="/arbuve/sikdatnes/">Vairāk par sīkdatnēm</a>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn--plain" data-consent="accept">Pieņemt visas</button>
+    <button type="button" class="btn btn--plain" data-consent="reject">Noraidīt neobligātās</button>
+    <button type="button" class="btn btn--plain" data-consent="customize">Pielāgot izvēli</button>
+  </div>
+</section>
+<dialog id="cookie-dialog" class="cookie-dialog" aria-labelledby="cookie-dialog-title">
+  <form method="dialog">
+    <button type="button" class="dialog-close" data-consent="close" aria-label="Aizvērt">×</button>
+    <h2 id="cookie-dialog-title">Sīkdatņu iestatījumi</h2>
+    <p>Izvēlieties, kuras sīkdatnes atļaujat. Izvēli varat mainīt jebkurā laikā vietnes kājenē.</p>
+    <div class="toggle-row">
+      <div><b>Nepieciešamās</b><small>Vietnes darbība un jūsu sīkdatņu izvēles saglabāšana. Vienmēr ieslēgtas.</small></div>
+      <label class="switch"><input type="checkbox" checked disabled aria-label="Nepieciešamās sīkdatnes, vienmēr ieslēgtas"><span></span></label>
+    </div>
+    <div class="toggle-row">
+      <div><b>Analītika</b><small>Apkopota apmeklējumu statistika (Google Analytics caur Google Tag Manager), lai saprastu, kas lapā darbojas.</small></div>
+      <label class="switch"><input type="checkbox" name="analytics" aria-label="Analītikas sīkdatnes"><span></span></label>
+    </div>
+    <div class="toggle-row">
+      <div><b>Mārketings</b><small>Reklāmu efektivitātes mērīšana (piem., Meta un Google reklāmas).</small></div>
+      <label class="switch"><input type="checkbox" name="marketing" aria-label="Mārketinga sīkdatnes"><span></span></label>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn btn--plain" type="submit">Saglabāt izvēli</button>
+      <button class="btn btn--plain btn--ghost" type="button" data-consent="reject">Noraidīt neobligātās</button>
+      <button class="btn btn--plain btn--ghost" type="button" data-consent="accept">Pieņemt visas</button>
+    </div>
+  </form>
+</dialog>
 </body>
 </html>
