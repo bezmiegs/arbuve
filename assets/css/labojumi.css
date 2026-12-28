@@ -65,3 +65,9 @@
 .footer-piekrisana + .footer-small { margin-top: 1rem; padding-top: 0; border-top: 0; align-items: center; }
 .prose { max-width: 36em; }
 @media (max-width: 767px) { .site-footer { padding-bottom: 5.5rem; } }
+/* telefonā WhatsApp poga paslēpjas, ritinot uz leju */
+@media (max-width: 767px) {
+  .wa-float { transition: transform .25s ease-out; }
+  .wa-float.wa-prom:not(:focus-visible) { transform: translateY(calc(100% + 6rem)); }
+}
+@media (prefers-reduced-motion: reduce) { .wa-float { transition: none; } }
