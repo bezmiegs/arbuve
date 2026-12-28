@@ -32,10 +32,10 @@
 <link rel="stylesheet" href="/arbuve/assets/css/site.css?v=20261204c">
 <script src="/arbuve/assets/js/consent.js?v=20261204c" defer></script>
 
-<link rel="stylesheet" href="/arbuve/assets/css/labojumi.css?v=4">
-<link rel="stylesheet" href="/arbuve/assets/css/v2.css?v=4">
-<script src="/arbuve/assets/js/paraugs.js" defer></script>
-<script src="/arbuve/assets/js/jauna.js" defer></script>
+<link rel="stylesheet" href="/arbuve/assets/css/labojumi.css?v=5">
+<link rel="stylesheet" href="/arbuve/assets/css/v2.css?v=5">
+<script src="/arbuve/assets/js/paraugs.js?v=5" defer></script>
+<script src="/arbuve/assets/js/jauna.js?v=5" defer></script>
 </head>
 <body>
 <div class="js v2">
@@ -194,7 +194,7 @@
 <li><span>Tālrunis</span><a href="tel:+37126547926">26 547 926</a></li>
 <li><span>E-pasts</span><a href="mailto:a.r.a.buve@inbox.lv">a.r.a.buve@inbox.lv</a></li>
 </ul></div>
-<div class="lead-form"><form aria-labelledby="form-title" class="form" id="pieteikuma-forma" data-a="submit">
+<div class="lead-form"><form method="post" aria-labelledby="form-title" class="form" id="pieteikuma-forma" data-a="submit">
 
 
 <div class="form__head"><span id="form-title">Tāmes pieteikums</span><span>Bez maksas</span></div>
@@ -246,21 +246,14 @@
 <textarea id="lf-message" maxlength="2000" name="message" placeholder="Platība, stāvi, vai ir projekts…" rows="3"></textarea>
 </div>
 </fieldset>
-
-
-
-
-
-
-
-<p class="form__privacy">Pieteikumu izmantojam tikai, lai sazinātos par jūsu māju. Vairāk - <a href="/arbuve/privatums/">Privātuma politikā</a>.</p>
 <p aria-live="polite" class="form-status" role="status"></p>
 <button class="btn btn--block" type="submit"><span>Saņemt bezmaksas konsultāciju</span></button>
+<p class="form__privacy">Nosūtot pieteikumu, jūs piekrītat mūsu <a href="/arbuve/privatums/">privātuma politikai</a>.</p>
 <div class="form__after"><span>Bez maksas</span><span>Bez saistībām</span><span>Arnis atzvana pats</span></div>
 </form></div>
 </div></section>
 </main>
-<dialog class="jaut" id="jautajumi" aria-label="Bezmaksas konsultācija"><form class="jaut__in" data-a="sendQ">
+<dialog class="jaut" id="jautajumi" aria-label="Bezmaksas konsultācija"><form class="jaut__in" method="post" data-solis>
 <div class="jaut__top"><button class="jaut__poga nav-redzams" type="button" data-a="backQ">Atpakaļ</button><span class="jaut__nr" aria-live="polite">1. no 4</span><button class="jaut__poga" type="button" data-a="closeQ">Aizvērt</button></div>
 <div class="jaut__josla j0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="jaut__solis ir-tagad"><h2 tabindex="-1">Vai jums ir zemes gabals?</h2><div class="jaut__izvele"><button type="button" aria-pressed="false" data-c="0">Jā, ar būvatļauju</button><button type="button" aria-pressed="false" data-c="0">Jā, bez būvatļaujas</button><button type="button" aria-pressed="false" data-c="0">Vēl meklēju</button></div><input type="hidden" name="zemes_gabals" value=""></div>
@@ -271,8 +264,7 @@
 <div class="field"><label for="jq-phone">Tālrunis</label><input autocomplete="tel" id="jq-phone" inputmode="tel" maxlength="30" name="phone" required="" type="tel"></div>
 <div class="field"><label for="jq-message">Par jūsu ieceri <span class="opt">(nav obligāts)</span></label><textarea id="jq-message" maxlength="2000" name="message" placeholder="Platība, stāvi, vai ir projekts…" rows="2"></textarea></div>
 <button class="btn btn--block" type="submit"><span>Nosūtīt pieteikumu</span></button>
-<p class="form__privacy">Pieteikumu izmantojam tikai, lai sazinātos par jūsu māju. Vairāk - <a href="/arbuve/privatums/">Privātuma politikā</a>.</p></div>
-<div class="jaut__solis"><h2 tabindex="-1">Paldies! Arnis jums piezvanīs.</h2><p>Sarunā izrunāsiet ieceri, zemes gabalu un budžetu un vienosieties par bezmaksas konsultāciju.</p><p class="jaut__piez">Šis ir paraugs. Dati nekur netika nosūtīti.</p><button class="btn btn--block" type="button" data-a="closeQ"><span>Atpakaļ uz lapu</span></button></div>
+<p class="form__privacy">Nosūtot pieteikumu, jūs piekrītat mūsu <a href="/arbuve/privatums/">privātuma politikai</a>.</p></div>
 </form></dialog>
 <footer class="site-footer">
 <div class="wrap">
@@ -306,9 +298,9 @@
 </div>
 </div>
 </div>
-<p class="footer-piekrisana">Lietojot šo vietni, jūs automātiski piekrītat tās <a href="/arbuve/privatums/">Privātuma politikai</a>. Analītikas un mārketinga sīkdatnes ieslēdzam tikai ar jūsu atsevišķu atļauju.</p>
+<p class="footer-piekrisana">Izmantojot šo lapu, jūs piekrītat mūsu <a href="/arbuve/privatums/">privātuma politikai</a>.</p>
 <div class="footer-small">
-<span>© <span data-year>2026</span> SIA “A.R.A. BŪVE”</span>
+<span>© <span data-year>2026</span> SIA “A.R.A. BŪVE”, reģ. nr. 42103102668</span>
 <span><a href="/arbuve/privatums/">Privātuma politika</a> · <a href="/arbuve/sikdatnes/">Sīkdatnes</a> · <button class="link-btn" type="button" data-consent="settings">Sīkdatņu iestatījumi</button></span>
 </div>
 </div>
