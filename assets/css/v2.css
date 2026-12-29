@@ -134,7 +134,7 @@
 /* pārskatā uz audekla (ļoti augsts logs) stāsts stāv režģī, lai redzami visi kadri */
 @media (min-height: 3000px) {
   .v2 { --section-y: 2.5rem; }
-  .v2 .vakars__in { min-height: 50rem; }
+  .v2 .vakars__in { min-height: 44rem; }
   .v2 .stasts__kadri { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .v2 .solis { position: static; height: auto; min-height: 0; grid-template: 20rem auto / minmax(0, 1fr); }
   .v2 .process li { padding-block: 1.1rem; }
@@ -197,4 +197,33 @@
   .v2 .vakars__bot { align-self: flex-start; min-height: 0; margin-top: .75rem; padding-bottom: 0; gap: .5rem .625rem; }
   .v2 .vakars__bot .tel-link { font-size: .8125rem; }
   .v2 .vakars__bot .sledzis { padding: 0 .625rem; font-size: .8125rem; }
+}
+
+/* ---------- kā top māja, trešais objekts ---------- */
+.v2 .posmi { list-style: none; margin: clamp(2rem, 1.5rem + 2vw, 3.5rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.25rem; }
+.v2 .posmi__foto { position: relative; }
+.v2 .posmi__foto img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.v2 .posmi h3 { margin: 1rem 0 0; font-size: 1.375rem; line-height: 1.2; }
+.v2 .posmi p { margin: .375rem 0 0; color: var(--muted); }
+.v2 .posmi .vizual { left: .625rem; bottom: .625rem; }
+.v2 .objekts--brunais { margin-bottom: clamp(3.5rem, 2rem + 5vw, 7rem); }
+.v2 .gaita { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.v2 .gaita img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.v2 .gaita p { margin: .625rem 0 0; font-size: .9375rem; }
+@media (max-width: 899px) { .v2 .posmi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) {
+  .v2 .posmi { gap: 1.5rem .75rem; }
+  .v2 .posmi h3 { margin-top: .75rem; font-size: 1.125rem; }
+  .v2 .posmi p { font-size: .875rem; line-height: 1.4; }
+  .v2 .posmi .vizual { left: .375rem; bottom: .375rem; padding: .25rem .4rem; font-size: .6875rem; }
+  .v2 .gaita { grid-template-columns: minmax(0, 1fr); }
+}
+.v2 #posmi-title + .lead { margin-top: 1rem; }
+/* tikai Claude projekta pārskatam (rāmis līdz 8000 px), apmeklētājs to neredz */
+@media (min-height: 3000px) {
+  .v2 .posmi__foto img { aspect-ratio: 4 / 3; }
+  .v2 .objekts { margin-top: 2rem; }
+  .v2 .objekts--brunais { margin-bottom: 2.5rem; }
+  .v2 .objekts__foto img, .v2 .objekts--pretim .objekts__foto img { aspect-ratio: 3 / 1; }
+  .v2 .gaita img { aspect-ratio: 16 / 9; }
 }
