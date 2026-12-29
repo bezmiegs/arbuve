@@ -71,3 +71,13 @@
   .wa-float.wa-prom:not(:focus-visible) { transform: translateY(calc(100% + 6rem)); }
 }
 @media (prefers-reduced-motion: reduce) { .wa-float { transition: none; } }
+/* adrese un karte zem pieteikuma formas */
+.karte { margin-top: clamp(2.5rem, 2rem + 2vw, 4rem); padding-top: 1.5rem; border-top: 1px solid var(--line-dark); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.karte__adrese { margin: 0; max-width: none; font-weight: 600; font-size: 1.125rem; }
+.karte__adrese span { display: block; margin-bottom: .25rem; font-weight: 400; font-size: .9375rem; color: rgb(242 237 227 / .8); }
+.karte__pogas { display: flex; flex-wrap: wrap; gap: .75rem; }
+.karte__pogas button, .karte__pogas a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1.1rem; border: 1px solid rgb(242 237 227 / .55); border-radius: var(--radius); background: none; color: inherit; font: 600 1rem/1.2 var(--font); text-decoration: none; cursor: pointer; }
+.karte__pogas button:hover, .karte__pogas a:hover { background: var(--paper); color: var(--ink); }
+.karte__rams { flex: 1 0 100%; }
+.karte__rams[hidden] { display: none; }
+.karte__rams iframe { display: block; width: 100%; height: clamp(20rem, 50vh, 28rem); border: 0; }
